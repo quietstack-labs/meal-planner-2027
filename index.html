@@ -58,6 +58,19 @@
   .cross a { color:var(--acc); font-weight:700; }
   footer { color:var(--muted); font-size:.85rem; text-align:center; padding:24px 0 40px; }
   .price { font-size:1.6rem; font-weight:800; }
+
+  .kit-preview { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:20px 0 8px; }
+  .kit-preview summary { cursor:pointer; font-weight:700; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .kit-preview summary::-webkit-details-marker { display:none; }
+  .kit-preview summary::after { content:"▾"; font-size:.9rem; color:var(--muted); }
+  .kit-preview[open] summary::after { content:"▴"; }
+  .kit-preview .kp-meta { font-size:.86rem; color:var(--muted); margin:8px 0 10px; }
+  .kit-preview .kp-list { margin:0 0 12px; padding-left:18px; font-size:.88rem; }
+  .kit-preview .kp-list code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.82rem; }
+  .kit-preview .kp-tabs { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .kit-preview .kp-tabs span { font-size:.78rem; padding:3px 8px; border-radius:999px; border:1px solid var(--line); color:var(--txt); background:var(--bg); }
+  .btn.buy s { opacity:.7; font-weight:500; margin-right:4px; }
+
 </style>
   <script defer src="https://analytics.ratingplay.cc/script.js" data-website-id="f09cc432-5fee-4ad2-9967-1f3184823564"></script>
 </head>
@@ -68,7 +81,7 @@
   <div class="wrap">
     <h1>Meal Planner &amp; Grocery Budget 2027</h1>
     <p>Plan the week's meals, shop by aisle and keep the grocery budget on track: an Excel &amp; Google Sheets workbook plus a 15-page printable planner.</p>
-    <a class="btn buy" id="buy" href="https://playmaster72.gumroad.com/l/meal-planner-2027?offer_code=CYBER40" data-umami-event="gumroad-click">Get it for $9</a>
+    <a class="btn buy" id="buy" href="https://playmaster72.gumroad.com/l/meal-planner-2027?offer_code=CYBER40" data-umami-event="gumroad-click">Get it — <s>$9</s> $5.40 (40% OFF · CYBER40)</a>
     <a class="btn ghost" href="meal-planner-2027-free-sample.pdf" download>Free weekly plan + grocery list (PDF)</a>
     <img src="img/cover-1280x720.png" alt="Meal Planner and Grocery Budget 2027 cover with weekly meal plan and budget pages" width="1280" height="720">
   </div>
@@ -119,8 +132,20 @@
     <details><summary>Can I try it first?</summary><p>Yes. The 1-page weekly plan and grocery list is free to download.</p></details>
   </section>
 
+  <details class="kit-preview" open data-umami-event="kit-preview">
+    <summary>Inspect inside the instant download (meal-planner-2027-v1.0.zip · 6 files)</summary>
+    <p class="kp-meta">Verified ZIP manifest — instant download after Gumroad checkout (Excel, Google Sheets &amp; printable PDF, no macros):</p>
+    <ul class="kp-list">
+      <li><code>meal-planner-2027.xlsx</code> (43.4 KB) — 7 formula-linked tabs, currency-neutral, editable recipes &amp; grocery budget</li>
+      <li><code>meal-planner-2027-printable-USLetter.pdf</code> (26.9 KB) — clean printable weekly planner &amp; aisle-grouped shopping list</li>
+      <li><code>meal-planner-2027-free-sample.pdf</code> (4.0 KB) + <code>README.md</code> + <code>LICENSE.txt</code></li>
+    </ul>
+    <div class="kp-meta" style="margin-bottom:4px">Exact 7 workbook tabs included:</div>
+    <div class="kp-tabs"><span>Start Here</span><span>Weekly Meal Plan</span><span>Recipe Bank</span><span>Grocery List</span><span>Grocery Budget</span><span>Pantry Inventory</span><span>Price Book</span></div>
+  </details>
+
   <div class="cta">
-    <a class="btn buy" href="https://playmaster72.gumroad.com/l/meal-planner-2027?offer_code=CYBER40" data-buy data-umami-event="gumroad-click">Get the meal planner, $9</a>
+    <a class="btn buy" href="https://playmaster72.gumroad.com/l/meal-planner-2027?offer_code=CYBER40" data-buy data-umami-event="gumroad-click">Get the meal planner — <s>$9</s> $5.40 (40% OFF · CYBER40)</a>
     <a class="btn" style="color:var(--acc)" href="meal-planner-2027-free-sample.pdf" download>or grab the free sample first</a>
   </div>
 
